@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="title">
+  <title id="title">Qasim Munir: cloud, infrastructure, SOC and offensive security</title>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: 'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <clipPath id="card"><rect width="880" height="200" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="200" fill="#121418"/>
+    <g fill="none" stroke-width="2">
+      <circle cx="760" cy="100" r="70" stroke="#2c3139"/>
+      <circle cx="760" cy="100" r="44" stroke="#2c3139" stroke-dasharray="6 6"/>
+      <circle cx="760" cy="100" r="16" stroke="#3b4a52"/>
+      <line x1="760" y1="18" x2="760" y2="74" stroke="#2c3139"/>
+      <line x1="760" y1="126" x2="760" y2="182" stroke="#2c3139"/>
+      <line x1="678" y1="100" x2="734" y2="100" stroke="#2c3139"/>
+      <line x1="786" y1="100" x2="842" y2="100" stroke="#2c3139"/>
+    </g>
+    <circle cx="760" cy="100" r="4" fill="#f25a4a"/>
+    <text x="40" y="58" class="mono" font-size="13" letter-spacing="1" fill="#f25a4a">// savitar0x01 · stockholm</text>
+    <text x="40" y="124" class="sans" font-size="64" font-weight="700" letter-spacing="-1" fill="#ffffff">QASIM MUNIR</text>
+    <text x="40" y="158" class="mono" font-size="16" fill="#4fd1e8">cloud · infrastructure · soc · offensive security</text>
+    <rect y="197" width="880" height="3" fill="#4fd1e8"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="199" rx="10" fill="none" stroke="#2c3139"/>
+</svg>

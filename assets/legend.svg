@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="18" viewBox="0 0 150 18" role="img" aria-labelledby="title">
+  <title id="title">Contribution colours, from less to more</title>
+  <style>text { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; fill: #8c9099; }</style>
+  <text x="0" y="13">less</text>
+  <rect x="36" y="3" width="11" height="11" rx="2" fill="#23262d"/>
+  <rect x="51" y="3" width="11" height="11" rx="2" fill="#3b2f6b"/>
+  <rect x="66" y="3" width="11" height="11" rx="2" fill="#2f5f9f"/>
+  <rect x="81" y="3" width="11" height="11" rx="2" fill="#3fb5c9"/>
+  <rect x="96" y="3" width="11" height="11" rx="2" fill="#8ef0c0"/>
+  <text x="114" y="13">more</text>
+</svg>
